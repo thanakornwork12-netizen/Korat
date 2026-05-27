@@ -786,15 +786,7 @@ export default function App() {
                 />
               </TiltCard>
               {/* Floating badge */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.7, y: 20 }}
-                animate={{ opacity: 1, scale: 1, y: 0 }}
-                transition={{ delay: 1.1, type: "spring", stiffness: 250, damping: 18 }}
-                className="absolute -bottom-5 -left-6 bg-white rounded-2xl px-5 py-4 card-shadow border border-[#C4934A]/20"
-              >
-                <p className="text-[10px] text-[#8B6545] font-body font-medium uppercase tracking-wider">ประสบการณ์</p>
-                <p className="font-display text-2xl text-[#8B5E30] font-medium">25+ ปี</p>
-              </motion.div>
+             
             </motion.div>
           </div>
         </motion.div>
@@ -1360,13 +1352,8 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Quick form */}
-              <div className="bg-white rounded-2xl sm:rounded-3xl border-2 border-[#C4934A]/25 p-5 sm:p-6 card-shadow">
-                <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#C4934A] to-transparent rounded-t-3xl" />
-                <p className="text-[10px] text-[#8B5E30] tracking-widest uppercase font-body font-bold mb-1">ลงทะเบียนสอบถาม</p>
-                <p className="text-[#1A0E06] text-sm font-bold mb-4">กรอกข้อมูล รับคำปรึกษาฟรี</p>
-                <QuickForm />
-              </div>
+            
+              
             </motion.div>
           </div>
         </div>
